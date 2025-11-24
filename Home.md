@@ -1,1 +1,3 @@
-Projeto MVC
+# Projeto MVC
+
+Este projeto é um exercício simples de faculdade desenvolvido para treinar o conteúdo de Java utilizando o padrão MVC (Model-View-Controller). O objetivo foi criar um sistema desktop funcional que permita cadastrar, listar e pesquisar produtos sustentáveis, consolidando conceitos fundamentais de organização de código, separação de responsabilidades e interação com interface gráfica Swing.
